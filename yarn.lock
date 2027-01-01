@@ -2,10 +2,14 @@
 # yarn lockfile v1
 
 
-"2ch-trip@^1.0.1":
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/2ch-trip/-/2ch-trip-1.0.1.tgz#21a03a617c26b6187191e2b6fc9f3599dd4a6472"
-  integrity sha512-+7ZQcnVK/AjmfbR2DVZ3TJEeksMUmk8s9DpKNMXbhlqf68eru6gWtw7dPPPDs67XomeXiToeYP2CZ8QDxeBzdA==
+"2ch-trip@^4.0.0":
+  version "4.1.1"
+  resolved "https://registry.yarnpkg.com/2ch-trip/-/2ch-trip-4.1.1.tgz#6bf39f761df64d03e773d2693c59fbe301fc72d2"
+  integrity sha512-JgO1Lr+Cptv9w+p8doGlNWa36Ay6PX2PvR3RxVumURzmLIIdmAGnMfOoGYQWuqe2OuN5HMNhUKBf+051R3+77A==
+  dependencies:
+    encoding-japanese "2.5.0"
+    js-sha1 "0.9.0"
+    unix-crypt-td-js "1.1.4"
 
 "@aashutoshrathi/word-wrap@^1.2.3":
   version "1.2.6"
@@ -1785,6 +1789,11 @@ emoji-regex@^8.0.0:
   version "8.0.0"
   resolved "https://registry.yarnpkg.com/emoji-regex/-/emoji-regex-8.0.0.tgz#e818fd69ce5ccfcb404594f842963bf53164cc37"
   integrity sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==
+
+encoding-japanese@2.5.0:
+  version "2.5.0"
+  resolved "https://registry.yarnpkg.com/encoding-japanese/-/encoding-japanese-2.5.0.tgz#15129d5e3c8f367fa4015301c93f9eae37ece3ac"
+  integrity sha512-5TKhaMWTUF777NQ16OrAkJFuEd1uOnEBw8ODeXFTc/Y9csZZQ6/jiIS5r4aFuzfowu9gLGrE51zqI2H0dLwlmg==
 
 encoding-japanese@^1.0.30:
   version "1.0.30"
@@ -3659,6 +3668,11 @@ jest@26.6.3:
     import-local "^3.0.2"
     jest-cli "^26.6.3"
 
+js-sha1@0.9.0:
+  version "0.9.0"
+  resolved "https://registry.yarnpkg.com/js-sha1/-/js-sha1-0.9.0.tgz#27f7e8ff7c958da171bedf1ca9901303d02c4055"
+  integrity sha512-GxgEsda9WIruWyzBxIa7LlfxeeC5snS4H5p/EWyc/xqRpDsiRtwjp8rbyVhcQjQP+xXSmzuNBOaY0QqhiN+ztQ==
+
 "js-tokens@^3.0.0 || ^4.0.0", js-tokens@^4.0.0:
   version "4.0.0"
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-4.0.0.tgz#19203fb59991df98e3a287050d4647cdeaf32499"
@@ -5491,6 +5505,11 @@ universalify@^0.2.0:
   version "0.2.0"
   resolved "https://registry.yarnpkg.com/universalify/-/universalify-0.2.0.tgz#6451760566fa857534745ab1dde952d1b1761be0"
   integrity sha512-CJ1QgKmNg3CwvAv/kOFmtnEN05f0D/cn9QntgNOQlQF9dgvVTHj3t+8JPdjqawCHk7V/KA+fbUqzZ9XWhcqPUg==
+
+unix-crypt-td-js@1.1.4:
+  version "1.1.4"
+  resolved "https://registry.yarnpkg.com/unix-crypt-td-js/-/unix-crypt-td-js-1.1.4.tgz#4912dfad1c8aeb7d20fa0a39e4c31918c1d5d5dd"
+  integrity sha512-8rMeVYWSIyccIJscb9NdCfZKSRBKYTeVnwmiRYT2ulE3qd1RaDQ0xQDP+rI3ccIWbhu/zuo5cgN8z73belNZgw==
 
 unset-value@^1.0.0:
   version "1.0.0"
